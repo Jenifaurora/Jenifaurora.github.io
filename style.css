@@ -687,7 +687,7 @@ body::after{
 }
 
 
-/* ===== Jenifaurora contrast, vignette and footer finish ===== */
+
 body {
     position: relative;
     isolation: isolate;
@@ -698,7 +698,7 @@ body {
         #050405;
 }
 
-/* Restore the pronounced dark-corner vignette from the original look. */
+
 body::after {
     content: "";
     position: fixed;
@@ -732,7 +732,7 @@ header,
     z-index: 3;
 }
 
-/* Let the vignette shade section backgrounds; lift each section's content above it. */
+
 section {
     position: relative;
     z-index: auto;
@@ -757,7 +757,7 @@ header {
     background: transparent;
 }
 
-/* The reference look uses crisp white copy, not faded grey text. */
+
 body,
 .home-content p,
 .ambassador p,
@@ -960,7 +960,7 @@ body,
 }
 
 
-/* ===== Ambassador panel: match the supplied reference ===== */
+
 .ambassador {
     width: min(92%, 1100px);
     min-height: 0;
@@ -993,7 +993,7 @@ body,
     margin: 0;
 }
 
-/* ===== Spotify playback-responsive glow and equalizer ===== */
+
 .music-player-wrap {
     position: relative;
     padding: 1.2rem;
@@ -1079,7 +1079,7 @@ body,
     overflow: hidden;
 }
 
-/* The Spotify iFrame API replaces the mount element with its own iframe. */
+
 .music-player-wrap > iframe {
     display: block;
     width: 100%;
@@ -1107,7 +1107,7 @@ body,
     text-decoration: underline;
 }
 
-/* Keep the ambassador layout comfortable on phones. */
+
 @media (max-width: 768px) {
     .ambassador {
         width: 90%;
@@ -1137,7 +1137,7 @@ body,
 }
 
 
-/* ===== Subtle desktop cursor glow ===== */
+
 .custom-cursor {
     position: fixed;
     top: 0;
